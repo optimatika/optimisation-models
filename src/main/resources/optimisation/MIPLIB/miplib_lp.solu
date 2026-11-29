@@ -1,6 +1,7 @@
 # Optimal objective values of the LP relaxations of the MIPLIB models - every variable's integer property
 # removed, the bounds kept - in the format of miplib.solu: "=opt= name value", or "=inf= name" and
-# "=unbd= name" for a relaxation that is infeasible or unbounded. A model with no line has no value yet.
+# "=unbd= name" for a relaxation that is infeasible or unbounded, and "=unkn= name" for one with no known
+# value. A model with no line has no value yet.
 #
 # Each line ends with where its value comes from:
 #
@@ -36,7 +37,7 @@
 #           HiGHS 4.66562e-4, ojAlgo-LP 4.66558e-4 and SCIP 4.66549e-4 agree to 3e-5 relative, not 1e-6.
 #           The HiGHS value is used. CPLEX gives 4.70631e-4.
 #
-# Models still without a value:
+# No known value, "=unkn=":
 #
 # control20-5-10-5, control30-5-10-4
 #           coefficients up to 6e23 - HiGHS does not load them.
@@ -105,7 +106,9 @@
 =opt=	chromaticindex128-5	3.0000000000E+00	# computed
 =opt=	chromaticindex32-8	3.0000000000E+00	# computed
 =opt=	cod105	-1.8285714286E+01	# computed
+=unkn=	control20-5-10-5
 =opt=	control30-3-2-3	-2.0763026788E+07	# computed
+=unkn=	control30-5-10-4
 =opt=	cost266-UUE	2.0161515664E+07	# computed
 =opt=	cov1075	17.142857	# 2010
 =opt=	cracpb1	2.2199000000E+04	# computed
@@ -120,6 +123,7 @@
 =opt=	cvs16r89-60	-8.9000000000E+01	# computed
 =opt=	danoint	62.637280418	# 3.0, 2010
 =opt=	dcmulti	183975.5397	# 3.0
+=unkn=	dell
 =opt=	dfn-gwin-UUM	27467.257235	# 2010
 =opt=	diamond	-1.0000000000E+00	# computed
 =opt=	disctom	-5.0000000000E+03	# computed
