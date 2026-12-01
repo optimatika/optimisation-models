@@ -10,15 +10,15 @@ The models and data are under the MIT license, see [LICENSE](LICENSE). A few mod
 
 [MINIZINC.solu](MINIZINC.solu) has a status – and objective value – per model, from HiGHS with a 30 s time limit. "solved" is a solution to a satisfaction problem. "feasible" (a solution, not proven optimal) and "unknown" only mean HiGHS did not get further in that time.
 
-Then checked against the [MiniZinc Challenge](https://www.minizinc.org/challenge/) results, 2010–2026 – each year's per-instance results are at `https://www.minizinc.org/challenge/<year>/results.json`. 185 of the models are challenge instances. Where a challenge solver proved an optimum, that optimum is used – once CP-SAT or SCIP proved, or reached, the same value on the FlatZinc file here, as a challenge instance can be another version of the model. That made 49 more models optimal, and the challenge agrees with all 88 of HiGHS's optimal values that are challenge instances. One, `gfd-schedule__n30f3d30m7k4`, is another version: CP-SAT and HiGHS both prove 8 here, the challenge's optimum is 1 – so it is optimal 8. Eight more have a proven challenge optimum that nothing has reached here yet, so they are still feasible or unknown. HiGHS 1.16 also called `hrc__exp2-1-4795` unsat – it has an optimum, 5. The other unsat ones are proven unsat by CP-SAT too.
+Then checked against the [MiniZinc Challenge](https://www.minizinc.org/challenge/) results, 2010–2026 – each year's per-instance results are at `https://www.minizinc.org/challenge/<year>/results.json`. 185 of the models are challenge instances. Where a challenge solver proved an optimum, that optimum is used – once CP-SAT or SCIP proved, or reached, the same value on the FlatZinc file here, as a challenge instance can be another version of the model. That made 49 more models optimal, and the challenge agrees with all 88 of HiGHS's optimal values that are challenge instances. One, `gfd-schedule__n30f3d30m7k4`, is another version: CP-SAT and HiGHS both prove 8 here, the challenge's optimum is 1 – so it is optimal 8. Eight more have a proven challenge optimum that nothing has reached here yet, so they are still feasible or unknown. HiGHS 1.16 also called `hrc__exp2-1-4795` unsat – it has an optimum, 5. Two that HiGHS left unknown, `market_split__u4-01` and `search_stress__08_08`, are unsat – CP-SAT and CPLEX prove it. The other unsat ones are proven unsat by CP-SAT too.
 
 | Status | Models |
 |:-------|-------:|
 | optimal | 251 |
 | solved | 91 |
 | feasible | 60 |
-| unsat | 12 |
-| unknown | 35 |
+| unsat | 14 |
+| unknown | 33 |
 
 ## Categories
 
@@ -252,7 +252,7 @@ One folder per category, by what the problem is about, each with a list of its m
 | market_split__s3-01 | packing-cutting | 20 | 20 | 3 | sat | solved |
 | market_split__s5-05 | packing-cutting | 40 | 40 | 5 | sat | unknown |
 | market_split__u3-06 | packing-cutting | 20 | 20 | 3 | sat | unsat |
-| market_split__u4-01 | packing-cutting | 30 | 30 | 4 | sat | unknown |
+| market_split__u4-01 | packing-cutting | 30 | 30 | 4 | sat | unsat |
 | market_split__u5-10 | packing-cutting | 40 | 40 | 5 | sat | unknown |
 | maximum-dag__15_05 | graph | 142 | 142 | 205 | max | optimal 46 |
 | maximum-dag__25_01 | graph | 231 | 231 | 337 | max | optimal 71 |
@@ -377,7 +377,7 @@ One folder per category, by what the problem is about, each with a list of its m
 | search_stress2__02_07 | synthetic | 43 | 43 | 56 | sat | unsat |
 | search_stress__04_04 | synthetic | 54 | 54 | 74 | sat | unsat |
 | search_stress__08_04 | synthetic | 106 | 106 | 146 | sat | unsat |
-| search_stress__08_08 | synthetic | 346 | 346 | 562 | sat | unknown |
+| search_stress__08_08 | synthetic | 346 | 346 | 562 | sat | unsat |
 | ship-schedule__3Ships | scheduling | 2,675 | 2,675 | 4,324 | max | optimal 265650 |
 | ship-schedule__3ShipsMixedUnconst | scheduling | 2,592 | 2,592 | 4,221 | max | optimal 172500 |
 | ship-schedule__4ShipsMixed | scheduling | 3,398 | 3,398 | 5,476 | max | optimal 191750 |

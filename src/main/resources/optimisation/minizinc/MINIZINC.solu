@@ -7,6 +7,7 @@
 # optimum is here – but only once CP-SAT or SCIP had proved, or reached, the same value on the FlatZinc file
 # itself. A challenge instance can be another version of the model than the one compiled here. Every unsat
 # is proven by CP-SAT as well – HiGHS 1.16 also called hrc__exp2-1-4795 unsat, and it is not.
+# HiGHS left market_split__u4-01 and search_stress__08_08 unknown – CP-SAT and CPLEX prove them unsat.
 2DBinPacking__class_10_Class10_60_9 optimal 9
 2DBinPacking__class_1_Class1_20_4 optimal 6
 2DBinPacking__class_3_Class3_40_5 optimal 12
@@ -216,7 +217,7 @@ mario__mario_n_medium_5 optimal 771
 market_split__s3-01 solved
 market_split__s5-05 unknown
 market_split__u3-06 unsat
-market_split__u4-01 unknown
+market_split__u4-01 unsat
 market_split__u5-10 unknown
 maximum-dag__15_05 optimal 46
 maximum-dag__25_01 optimal 71
@@ -341,7 +342,7 @@ schur_numbers__7-3 solved
 search_stress2__02_07 unsat
 search_stress__04_04 unsat
 search_stress__08_04 unsat
-search_stress__08_08 unknown
+search_stress__08_08 unsat
 ship-schedule__3Ships optimal 265650
 ship-schedule__3ShipsMixedUnconst optimal 172500
 ship-schedule__4ShipsMixed optimal 191750
