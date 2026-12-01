@@ -19,6 +19,7 @@ repository and Maven artifact manageable.
 | [MIPLIB](src/main/resources/optimisation/MIPLIB) | 495 | MPS | MIP | miplib.zib.de |
 | [QPLIB](src/main/resources/optimisation/QPLIB) | 382 | LP + SOL | QP / MIQP | qplib.zib.de |
 | [minizinc](src/main/resources/optimisation/minizinc) | 449 | FlatZinc | MIP | github.com/MiniZinc/minizinc-benchmarks |
+| [qpbenchmark-mpc](src/main/resources/optimisation/qpbenchmark-mpc) | 64 | NumPy .npz | Convex QP | github.com/qpsolvers/mpc_qpbenchmark |
 
 ### burkardt
 
@@ -71,6 +72,13 @@ category (scheduling, routing, packing-cutting...), with reference results
 from HiGHS. Read with ojAlgo as `FileFormat.FZN`.
 See [minizinc/README.md](src/main/resources/optimisation/minizinc/README.md)
 for the categories and per-instance details.
+
+### qpbenchmark-mpc
+
+qpbenchmark's model predictive control test set: 64 convex QPs from
+robotics (walking, balancing, quadruped control), as saved by qpsolvers in
+NumPy's `.npz` format. Read with ojAlgo's `org.ojalgo.netio.NumPy`.
+See [qpbenchmark-mpc/README.md](src/main/resources/optimisation/qpbenchmark-mpc/README.md).
 
 ## Usage
 
